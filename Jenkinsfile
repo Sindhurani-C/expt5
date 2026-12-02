@@ -2,7 +2,7 @@ pipeline {
 agent any
 
 environment {
-DOCKER_IMAGE = 'nehapmca/exp5repo'
+DOCKER_IMAGE = 'sindhuuu12/expt5.12'
 DOCKER_CREDENTIALS = 'dockerhub_credentials'
 }
 
