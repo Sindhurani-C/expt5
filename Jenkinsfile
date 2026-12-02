@@ -11,7 +11,7 @@ stages {
 stage('Checkout') {
 steps {
 git branch: 'main',
-url: 'https://github.com/nehhaaa58/exp5.3.git'
+url: 'https://github.com/Sindhurani-C/expt5.git'
 }
 }
 
