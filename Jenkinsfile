@@ -36,11 +36,9 @@ credentialsId: 'dockerhub_credentials',
 usernameVariable: 'DOCKER_USER',
 passwordVariable: 'DOCKER_PASS'
 )
-]) {
-bat 'docker login -u %DOCKER_USER% -p
-%DOCKER_PASS%'
-bat 'docker push %DOCKER_IMAGE%:latest'
-bat 'docker logout'
+]) {  
+  bat 'docker login -u %DOCKER_USER% --password-stdin'
+
 
 }
 }
@@ -57,4 +55,3 @@ echo 'Pipeline execution failed!'
 }
 }
 }
-
