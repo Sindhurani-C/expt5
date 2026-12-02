@@ -38,6 +38,7 @@ passwordVariable: 'DOCKER_PASS'
 )
 ]) {  
   bat 'docker login -u %DOCKER_USER% --password-stdin'
+  bat '"C:\\Users\\Lenovo\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" build -t sindhuuu12/expt5.12:latest .'
 
 
 }
